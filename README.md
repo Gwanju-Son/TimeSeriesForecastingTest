@@ -5,10 +5,14 @@
 - 학번: 201801904
 - 제출일: 2025.12.11
 
-[![Open Lab Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/juho127/TimeSeriesForecastingTest/blob/main/lab_notebook.ipynb)
-[![Open Assignment in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/juho127/TimeSeriesForecastingTest/blob/main/assignment_notebook.ipynb)
+**원본 저장소:** 이 프로젝트는 [juho127/TimeSeriesForecastingTest](https://github.com/juho127/TimeSeriesForecastingTest)를 참고하여 작성되었습니다.
+
+[![Open Lab Notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Gwanju-Son/TimeSeriesForecastingTest/blob/main/lab_notebook.ipynb)
+[![Open Assignment in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Gwanju-Son/TimeSeriesForecastingTest/blob/main/assignment_notebook.ipynb)
 
 머신러닝을 활용하여 비트코인의 가격 변화 방향을 예측하고, **수익률을 극대화하는 트레이딩 전략**을 개발하는 실습 프로젝트입니다.
+
+> 📌 **Note**: 본 저장소는 원본 저장소의 코드와 구조를 참고하여 독자적으로 구현한 과제 제출용 저장소입니다.
 
 ---
 
